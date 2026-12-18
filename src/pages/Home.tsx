@@ -170,6 +170,40 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ================= BLOG ================= */}
+      <section className="section section-alt" id="blog">
+        <div className="container">
+          <Label>Schrijven</Label>
+          <h2 className="section-title">
+            <Brush>Recent geschreven.</Brush>
+          </h2>
+          <p className="section-intro">
+            Notities over wat ik bouw en leer —{" "}
+            <Link to="/blog" className="inline-link">bekijk alle artikelen →</Link>
+          </p>
+
+          <div className="cards-grid">
+            {content.blog.slice(0, 3).map((p) => (
+              <Link className="card link-card" to={`/blog/${p.slug}`} key={p.slug}>
+                <div className="app-top">
+                  <span className="row-kicker">
+                    {new Date(p.date + "T00:00:00").toLocaleDateString("nl-NL", {
+                      day: "numeric",
+                      month: "long",
+                      year: "numeric",
+                    })}
+                  </span>
+                  <span className="tag">{p.tag}</span>
+                </div>
+                <h3>{p.title}</h3>
+                <p>{p.excerpt}</p>
+                <span className="link-arrow">Lees verder →</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ================= GITHUB ================= */}
       <section className="band band-github" id="github">
         <div className="container">

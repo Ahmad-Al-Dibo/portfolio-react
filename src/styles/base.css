@@ -670,6 +670,29 @@ button { font-family: var(--font); }
   box-shadow: 6px 6px 0 var(--ink);
 }
 
+/* ---------------- Blog ---------------- */
+.blog-body {
+  margin: 26px 0 34px;
+  font-size: 1.08rem;
+  line-height: 1.8;
+  color: var(--muted);
+  font-weight: 500;
+}
+.blog-body p { margin: 0 0 1.4em; }
+.blog-body p:first-child {
+  font-size: 1.2rem;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.blog-foot {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding-top: 26px;
+  border-top: 3px solid var(--ink);
+}
+
 /* ---------------- Project-detail ---------------- */
 .back-link {
   display: inline-block;

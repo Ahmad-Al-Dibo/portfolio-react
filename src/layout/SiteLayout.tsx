@@ -83,6 +83,7 @@ export default function SiteLayout() {
           <nav className={`main-nav ${menuOpen ? "open" : ""}`} aria-label="Hoofdnavigatie">
             <NavLink to="/" end>Home</NavLink>
             <NavLink to="/projecten">Projecten</NavLink>
+            <NavLink to="/blog">Blog</NavLink>
             <SectionLink id="diensten">Diensten</SectionLink>
             <SectionLink id="apps">Apps</SectionLink>
             <SectionLink id="github">GitHub</SectionLink>

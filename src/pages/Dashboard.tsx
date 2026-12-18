@@ -23,6 +23,7 @@ const TABS = [
   "Websites",
   "GitHub",
   "Projecten",
+  "Blog",
   "Contact",
 ] as const;
 type Tab = (typeof TABS)[number];
@@ -231,6 +232,15 @@ const PROJECT_FIELDS: FieldDef[] = [
 const SOCIAL_FIELDS: FieldDef[] = [
   { key: "label", label: "Label (bv. GitHub)" },
   { key: "url", label: "URL", span: true },
+];
+
+const BLOG_FIELDS: FieldDef[] = [
+  { key: "slug", label: "Slug (url-vriendelijk, bv. mijn-artikel)" },
+  { key: "date", label: "Datum (JJJJ-MM-DD)" },
+  { key: "tag", label: "Tag (bv. AI, Release, Leren)" },
+  { key: "title", label: "Titel" },
+  { key: "excerpt", label: "Samenvatting (kort)", type: "textarea", span: true },
+  { key: "content", label: "Inhoud — lege regel = nieuwe paragraaf", type: "textarea", span: true },
 ];
 
 const STAT_FIELDS: FieldDef[] = [
@@ -543,6 +553,27 @@ export default function Dashboard() {
                 })}
                 onChange={(next) => update((c) => { c.projects = next as unknown as SiteContent["projects"]; })}
                 addLabel="Project toevoegen"
+              />
+            </section>
+          )}
+
+          {/* ---------- BLOG ---------- */}
+          {tab === "Blog" && (
+            <section className="dash-section">
+              <h2>Blogartikelen</h2>
+              <ListEditor
+                items={draft.blog as unknown as Item[]}
+                fields={BLOG_FIELDS}
+                makeBlank={() => ({
+                  slug: `artikel-${uid()}`,
+                  date: new Date().toISOString().slice(0, 10),
+                  tag: "Leren",
+                  title: "Nieuw artikel",
+                  excerpt: "Korte samenvatting…",
+                  content: "Eerste paragraaf.\n\nTweede paragraaf.",
+                })}
+                onChange={(next) => update((c) => { c.blog = next as unknown as SiteContent["blog"]; })}
+                addLabel="Artikel toevoegen"
               />
             </section>
           )}

@@ -119,6 +119,32 @@
       { "id": "repo-6", "icon": "🤖", "name": "Storys Generator", "description": "Islamic comic studio — van verhaal tot strip.", "stars": 0, "forks": 0, "lang": "Python", "color": "#3776AB", "url": "https://github.com/" }
     ]
   },
+  "blog": [
+    {
+      "slug": "waarom-ik-offline-first-bouw",
+      "title": "Waarom ik offline-first bouw",
+      "date": "2026-12-10",
+      "tag": "AI",
+      "excerpt": "Geen cloud, geen wachtrijen, geen data die je toestel verlaat — zo bouw ik mijn apps.",
+      "content": "Steeds meer apps sturen je data naar een server om er iets slims mee te doen. Ik draai de omgekeerde route: mijn apps draaien het model lokaal op het toestel.\n\nHet voordeel is niet alleen privacy. Een offline app werkt in de metro, in het buitenland zonder roaming, en op een toestel zonder snelle verbinding. Er is geen wachtrij, geen rate-limit en geen kosten per request.\n\nDe uitdaging is de rekenkracht. Een model op een telefoon is kleiner dan in de cloud, dus ik kies taken zorgvuldig: samenvatten, classificeren en assisteren kan prima lokaal. Zware taken blijven bewust achterwege in plaats van halfslachtig."
+    },
+    {
+      "slug": "adamprism-1-4-5-release",
+      "title": "AdamPrism 1.4.5: wat er nieuw is",
+      "date": "2026-12-13",
+      "tag": "Release",
+      "excerpt": "De nieuwste release van mijn offline Android-assistent: grotere modellen, snellere start en betere foutmeldingen.",
+      "content": "AdamPrism 1.4.5 is uit. De belangrijkste verbetering is ondersteuning voor grotere modellen zonder dat de app trager start — het model wordt nu slim geladen wanneer je het nodig hebt.\n\nDaarnaast zijn foutmeldingen eerlijker geworden: als er te weinig geheugen is, zegt de app dat nu in plaats van stil te falen. Kleine dingen, maar ze maken het verschil tussen een demo en een app die je dagelijks gebruikt.\n\nDe APK staat klaar op de downloadpagina — installeer hem door 'onbekende bronnen' toe te staan."
+    },
+    {
+      "slug": "van-html-naar-react",
+      "title": "Van HTML naar React: mijn reis tot nu toe",
+      "date": "2026-11-28",
+      "tag": "Leren",
+      "excerpt": "Hoe ik ben begonnen met statische pagina's en nu complete platforms bouw met React en Vite.",
+      "content": "Ik ben begonnen met platte HTML en CSS: pagina's die je kon openen in een browser, meer niet. Dat is nog steeds een goede basis — je leert precies wat de browser doet.\n\nDaarna kwam JavaScript, en later React. Het grootste verschil is niet de syntax, maar het denken: je beschrijft wat de interface moet zijn bij een bepaalde staat, in plaats van stappen te programmeren die hem veranderen.\n\nNu bouw ik complete platforms met routing, een eigen dashboard en automatische deploy. Elke stap voelde groot toen ik hem zette, maar achteraf is het altijd een kleine. Blijf bouwen."
+    }
+  ],
   "projects": [
     {
       "slug": "adamprism",
