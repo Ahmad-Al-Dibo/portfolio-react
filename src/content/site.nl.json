@@ -44,10 +44,38 @@
     },
     {
       "id": "svc-4",
+      "icon": "🧩",
+      "title": "Applicaties op maat",
+      "description": "Software die precies past bij jouw proces — van eerste idee tot werkende applicatie, gebouwd op de stack die bij het doel past.",
+      "points": ["Web, desktop of mobiel", "Schaalbaar vanaf dag één", "Tests en documentatie inbegrepen"]
+    },
+    {
+      "id": "svc-5",
+      "icon": "🎨",
+      "title": "Design & webdesign",
+      "description": "Interfaces die niet alleen mooi zijn maar ook werken: van wireframe en visuele identiteit tot pixel-perfect UI, direct in code geleverd.",
+      "points": ["UI/UX van wireframe tot build", "Neobrutalistisch tot clean", "Direct bruikbaar in je product"]
+    },
+    {
+      "id": "svc-6",
       "icon": "🤖",
-      "title": "AI & automatisering",
-      "description": "Lokale LLM's draaien, AI-pipelines bouwen, tekst/audio-verwerking — cloud-vrij waar mogelijk.",
-      "points": ["Lokale model-inferentie", "Audio → tekst pipelines", "AI-agent workflows"]
+      "title": "AI-agent systemen",
+      "description": "Autonome agents die taken uitvoeren met jouw tools: onderzoeken, verwerken, beslissen en rapporteren — altijd met menselijke controle.",
+      "points": ["Tool-gebruik en workflows", "Evaluatie en guardrails", "Koppeling aan je bestaande stack"]
+    },
+    {
+      "id": "svc-7",
+      "icon": "🔌",
+      "title": "LLM koppelen aan je services",
+      "description": "Je bestaande product verbinden met LLM's: chat-assistenten, RAG op je eigen documenten en tekstverwerking in je pipeline.",
+      "points": ["API-integratie (cloud én local)", "RAG op je eigen data", "Van prototype tot productie"]
+    },
+    {
+      "id": "svc-8",
+      "icon": "⚡",
+      "title": "LLM deployen op je server",
+      "description": "Een model hosten op je eigen infrastructuur en koppelen aan je services — snel, veilig en volledig onder jouw controle.",
+      "points": ["Modelkeuze en optimalisatie", "Server-setup (GPU/CPU)", "Monitoring en schaalbaarheid"]
     }
   ],
   "apps": [

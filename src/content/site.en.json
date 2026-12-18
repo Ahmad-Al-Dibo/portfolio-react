@@ -44,10 +44,38 @@
     },
     {
       "id": "svc-4",
+      "icon": "🧩",
+      "title": "Custom applications",
+      "description": "Software that fits your process exactly — from first idea to working application, built on the stack that suits the goal.",
+      "points": ["Web, desktop or mobile", "Scalable from day one", "Tests and documentation included"]
+    },
+    {
+      "id": "svc-5",
+      "icon": "🎨",
+      "title": "Design & web design",
+      "description": "Interfaces that not only look good but work: from wireframe and visual identity to pixel-perfect UI, delivered straight in code.",
+      "points": ["UI/UX from wireframe to build", "From brutalist to clean", "Directly usable in your product"]
+    },
+    {
+      "id": "svc-6",
       "icon": "🤖",
-      "title": "AI & automation",
-      "description": "Running local LLMs, building AI pipelines, text/audio processing — cloud-free wherever possible.",
-      "points": ["Local model inference", "Audio → text pipelines", "AI agent workflows"]
+      "title": "AI agent systems",
+      "description": "Autonomous agents that carry out tasks with your tools: research, process, decide and report — always with human control.",
+      "points": ["Tool use and workflows", "Evaluation and guardrails", "Connected to your existing stack"]
+    },
+    {
+      "id": "svc-7",
+      "icon": "🔌",
+      "title": "Connect LLMs to your services",
+      "description": "Connect your existing product to LLMs: chat assistants, RAG over your own documents and text processing in your pipeline.",
+      "points": ["API integration (cloud & local)", "RAG on your own data", "From prototype to production"]
+    },
+    {
+      "id": "svc-8",
+      "icon": "⚡",
+      "title": "Deploy an LLM on your server",
+      "description": "Host a model on your own infrastructure and connect it to your services — fast, safe and fully under your control.",
+      "points": ["Model choice and optimisation", "Server setup (GPU/CPU)", "Monitoring and scalability"]
     }
   ],
   "apps": [
