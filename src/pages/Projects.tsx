@@ -4,18 +4,16 @@ import { useContent } from "../context/ContentContext";
 
 /** Projecten-overzicht — alle projecten als kaarten met link naar detailpagina. */
 export default function Projects() {
-  const { content } = useContent();
+  const { content, t } = useContent();
 
   return (
     <section className="section page-hero">
       <div className="container">
-        <Label>Portfolio</Label>
+        <Label>{t.projects.kicker}</Label>
         <h1 className="section-title">
-          Alle <Brush>projecten.</Brush>
+          {t.projects.title1} <Brush>{t.projects.title2}</Brush>
         </h1>
-        <p className="section-intro">
-          Van Android-apps tot AI-tools — klik een project open voor de details.
-        </p>
+        <p className="section-intro">{t.projects.intro}</p>
 
         <div className="cards-grid">
           {content.projects.map((p) => (
@@ -28,11 +26,11 @@ export default function Projects() {
               <h3>{p.title}</h3>
               <p>{p.description}</p>
               <div className="chips">
-                {p.tech.map((t) => (
-                  <span className="chip" key={t}>{t}</span>
+                {p.tech.map((tech) => (
+                  <span className="chip" key={tech}>{tech}</span>
                 ))}
               </div>
-              <span className="link-arrow">Bekijk project →</span>
+              <span className="link-arrow">{t.projects.view}</span>
             </Link>
           ))}
         </div>

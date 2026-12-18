@@ -1,0 +1,236 @@
+{
+  "profile": {
+    "name": "Ahmad Al Dibo",
+    "kicker": "Software Developer · Netherlands",
+    "title": "Software Developer & AI Builder",
+    "intro": "I'm an <strong>app builder</strong>, <strong>web developer</strong> and <strong>AI maker</strong> who builds complete products — from first idea to working release.",
+    "location": "Netherlands",
+    "email": "you@example.com",
+    "availability": "Available for projects",
+    "githubUsername": "your-username",
+    "linkedinUrl": "https://www.linkedin.com/"
+  },
+  "stats": [
+    { "value": "2", "label": "Apps to download" },
+    { "value": "20+", "label": "Projects built" },
+    { "value": "100%", "label": "Offline-first where possible" }
+  ],
+  "stack": [
+    "Kotlin", "TypeScript", "React", "Next.js", "Node.js", "Python",
+    "FastAPI", "Rust", "Tauri", "Electron", "Supabase", "Prisma",
+    "spaCy", "Local LLM"
+  ],
+  "services": [
+    {
+      "id": "svc-1",
+      "icon": "🌐",
+      "title": "Websites & web apps",
+      "description": "From portfolio to full platform. Modern, fast and responsive sites built with React/Vite or Next.js.",
+      "points": ["Responsive & accessible", "Dark/light mode", "Custom CMS/dashboard possible"]
+    },
+    {
+      "id": "svc-2",
+      "icon": "📱",
+      "title": "Android apps",
+      "description": "Native Android apps in Kotlin. Offline-first, with tests, releases and clean documentation.",
+      "points": ["APK releases ready to use", "Offline-first architecture", "Local AI integration"]
+    },
+    {
+      "id": "svc-3",
+      "icon": "🖥️",
+      "title": "Desktop tools",
+      "description": "Windows/macOS/Linux tools with Tauri or Electron — fast, lightweight and professionally packaged.",
+      "points": ["Installers (exe/dmg)", "Automation & scripting", "File processing"]
+    },
+    {
+      "id": "svc-4",
+      "icon": "🤖",
+      "title": "AI & automation",
+      "description": "Running local LLMs, building AI pipelines, text/audio processing — cloud-free wherever possible.",
+      "points": ["Local model inference", "Audio → text pipelines", "AI agent workflows"]
+    }
+  ],
+  "apps": [
+    {
+      "id": "app-1",
+      "icon": "📱",
+      "name": "AdamPrism",
+      "platform": "Android · APK",
+      "description": "Offline-first Android assistant with local LLM support. Runs entirely on your device.",
+      "version": "v1.4.5",
+      "size": "112 MB",
+      "os": "Android 8+",
+      "downloadUrl": "https://github.com/Ahmad-Al-Dibo/portfolio/releases/download/v1.4.5/AdamPrism-1.4.5-code11-20261213.apk",
+      "available": true
+    },
+    {
+      "id": "app-2",
+      "icon": "📝",
+      "name": "MdLantern",
+      "platform": "Windows · EXE",
+      "description": "Lightweight local Markdown project explorer and editor. Search and edit fast, no cloud needed.",
+      "version": "v1.0.0",
+      "size": "83 MB",
+      "os": "Windows 10/11",
+      "downloadUrl": "https://github.com/Ahmad-Al-Dibo/portfolio/releases/download/v1.0.0/MdLantern.Setup.1.0.0.exe",
+      "available": true
+    },
+    {
+      "id": "app-3",
+      "icon": "🔌",
+      "name": "Phone Controller",
+      "platform": "Windows · Tauri",
+      "description": "Android Developer Toolkit: discover devices, stream the screen, read logcat, manage files and automate.",
+      "version": "v0.9 beta",
+      "size": "~15 MB",
+      "os": "Windows 10/11",
+      "downloadUrl": "",
+      "available": false
+    },
+    {
+      "id": "app-4",
+      "icon": "🎬",
+      "name": "Offline Video Platform",
+      "platform": "Android · APK",
+      "description": "Offline video platform: store content locally and watch it without an internet connection.",
+      "version": "v0.1 alpha",
+      "size": "~40 MB",
+      "os": "Android 8+",
+      "downloadUrl": "",
+      "available": false
+    }
+  ],
+  "websites": [
+    { "id": "web-1", "icon": "💼", "kicker": "Project 01 · Web app", "title": "Portfolio Platform", "description": "Full portfolio platform with its own dashboard and CMS (React + Supabase).", "url": "#" },
+    { "id": "web-2", "icon": "📊", "kicker": "Project 02 · Education", "title": "Dutch → Graph", "description": "Educational tool that analyses Dutch sentences and shows them as an interactive graph.", "url": "#" },
+    { "id": "web-3", "icon": "🛡️", "kicker": "Project 03 · Tool", "title": "LexiRules", "description": "Multilingual moderation policy engine — create, test and export rules.", "url": "#" },
+    { "id": "web-4", "icon": "🧭", "kicker": "Project 04 · Platform", "title": "GPS Fleet Management", "description": "Manage vehicles and trackers with live GPS tracking (Next.js + Prisma).", "url": "#" },
+    { "id": "web-5", "icon": "🎓", "kicker": "Project 05 · Learning", "title": "NEXUS Learning Platform", "description": "Learning platform with roadmaps, progress tracking and detailed feature documentation.", "url": "#" },
+    { "id": "web-6", "icon": "📖", "kicker": "Project 06 · AI", "title": "Quran Tartil Helper", "description": "Offline recitation check with phoneme alignment — fully local.", "url": "#" }
+  ],
+  "github": {
+    "profileUrl": "https://github.com/",
+    "repos": [
+      { "id": "repo-1", "icon": "📱", "name": "AdamPrism", "description": "Offline-first Android assistant with local LLMs.", "stars": 0, "forks": 0, "lang": "Kotlin", "color": "#7F52FF", "url": "https://github.com/" },
+      { "id": "repo-2", "icon": "📝", "name": "MdLantern", "description": "Lightweight local Markdown explorer and editor.", "stars": 0, "forks": 0, "lang": "TypeScript", "color": "#3178C6", "url": "https://github.com/" },
+      { "id": "repo-3", "icon": "🔌", "name": "Phone Controller", "description": "ADB Android Developer Toolkit for Windows.", "stars": 0, "forks": 0, "lang": "Rust", "color": "#FFA500", "url": "https://github.com/" },
+      { "id": "repo-4", "icon": "🌐", "name": "Portfolio Platform", "description": "This portfolio platform with dashboard and CMS.", "stars": 0, "forks": 0, "lang": "React", "color": "#61DAFB", "url": "https://github.com/" },
+      { "id": "repo-5", "icon": "📊", "name": "Nederlands-TO-Graph", "description": "Dutch syntax analyser using spaCy.", "stars": 0, "forks": 0, "lang": "Python", "color": "#3776AB", "url": "https://github.com/" },
+      { "id": "repo-6", "icon": "🤖", "name": "Storys Generator", "description": "Islamic comic studio — from story to pages.", "stars": 0, "forks": 0, "lang": "Python", "color": "#3776AB", "url": "https://github.com/" }
+    ]
+  },
+  "blog": [
+    {
+      "slug": "waarom-ik-offline-first-bouw",
+      "title": "Why I build offline-first",
+      "date": "2026-12-10",
+      "tag": "AI",
+      "excerpt": "No cloud, no queues, no data leaving your device — that's how I build my apps.",
+      "content": "More and more apps send your data to a server to do something smart with it. I run the opposite route: my apps run the model locally on the device.\n\nThe benefit isn't only privacy. An offline app works in the metro, abroad without roaming, and on a device without a fast connection. No queue, no rate-limit and no cost per request.\n\nThe challenge is compute power. A model on a phone is smaller than in the cloud, so I choose tasks carefully: summarising, classifying and assisting all work fine locally. Heavy tasks stay out on purpose instead of being half-baked."
+    },
+    {
+      "slug": "adamprism-1-4-5-release",
+      "title": "AdamPrism 1.4.5: what's new",
+      "date": "2026-12-13",
+      "tag": "Release",
+      "excerpt": "The latest release of my offline Android assistant: larger models, faster startup and better error messages.",
+      "content": "AdamPrism 1.4.5 is out. The most important improvement is support for larger models without slowing down startup — the model now loads lazily when you need it.\n\nError messages have also become more honest: if there isn't enough memory, the app now says so instead of failing silently. Small things, but they make the difference between a demo and an app you use daily.\n\nThe APK is ready on the download page — install it by allowing 'unknown sources'."
+    },
+    {
+      "slug": "van-html-naar-react",
+      "title": "From HTML to React: my journey so far",
+      "date": "2026-11-28",
+      "tag": "Learning",
+      "excerpt": "How I started with static pages and now build complete platforms with React and Vite.",
+      "content": "I started with plain HTML and CSS: pages you could open in a browser, nothing more. That's still a good foundation — you learn exactly what the browser does.\n\nThen came JavaScript, and later React. The biggest difference isn't the syntax, it's the thinking: you describe what the interface should be at a given state, instead of programming steps that change it.\n\nNow I build complete platforms with routing, my own dashboard and automatic deploy. Every step felt big when I took it, but in hindsight it was always a small one. Keep building."
+    }
+  ],
+  "projects": [
+    {
+      "slug": "adamprism",
+      "icon": "📱",
+      "kicker": "Android · Kotlin",
+      "title": "AdamPrism",
+      "description": "Offline-first Android assistant with local LLM support.",
+      "longDescription": "AdamPrism is a fully offline Android assistant. The model runs on the device via litertlm — no data ever leaves the device. The project follows a strict AGENTS.md workflow with backlog, user stories and ADRs, and ships as an APK with releases.",
+      "tech": ["Kotlin", "Android", "Local LLM", "litertlm"],
+      "status": "Active",
+      "highlights": ["Offline-first architecture", "Local model inference", "Automatic APK releases"],
+      "url": "#",
+      "githubUrl": "https://github.com/"
+    },
+    {
+      "slug": "mdlantern",
+      "icon": "📝",
+      "kicker": "Desktop · Electron",
+      "title": "MdLantern",
+      "description": "Lightweight local Markdown project explorer and editor.",
+      "longDescription": "MdLantern is a desktop app for browsing, reading and editing Markdown documentation in local project folders. Fast search through a file tree, Markdown preview and direct editing — completely without cloud.",
+      "tech": ["Electron", "TypeScript", "Vite", "Vitest"],
+      "status": "Stable",
+      "highlights": ["File tree with search", "Markdown preview", "Offline"],
+      "url": "#",
+      "githubUrl": "https://github.com/"
+    },
+    {
+      "slug": "phone-controller",
+      "icon": "🔌",
+      "kicker": "Desktop · Tauri",
+      "title": "Phone Controller",
+      "description": "Android Developer Toolkit for Windows with ADB integration.",
+      "longDescription": "A Windows desktop app (Tauri 2 + React) for managing Android devices: discovery via adb, screen streaming with scrcpy, filtered logcat, file transfer, app management and workflow automation with SQLite run history.",
+      "tech": ["Rust", "Tauri", "React", "ADB"],
+      "status": "Beta",
+      "highlights": ["USB + wireless pairing", "Screenrecord & scrcpy", "Workflow automation"],
+      "url": "#",
+      "githubUrl": "https://github.com/"
+    },
+    {
+      "slug": "gps-vlootbeheer",
+      "icon": "🧭",
+      "kicker": "Web · Next.js",
+      "title": "GPS Fleet Management",
+      "description": "Manage vehicles and trackers with live GPS tracking.",
+      "longDescription": "A fleet management platform for managing vehicles, people and GPS trackers, with a dashboard and infrastructure around FMC920 trackers. Built with Next.js and Prisma, with a detailed codebase guide for maintenance.",
+      "tech": ["Next.js", "Prisma", "TypeScript"],
+      "status": "Active",
+      "highlights": ["Live tracking", "Tracker management", "Dashboard"],
+      "url": "#",
+      "githubUrl": "https://github.com/Ahmad-Al-Dibo/GPS-tracker-systeem"
+    },
+    {
+      "slug": "quran-tartil-helper",
+      "icon": "📖",
+      "kicker": "AI · Python",
+      "title": "Quran Tartil Helper",
+      "description": "Offline recitation check with phoneme alignment — fully local.",
+      "longDescription": "An offline-first tool for checking Quran recitation. Audio is recorded or uploaded, the Quran-Lab Zipformer recognises phonemes, which are aligned with the selected ayahs and feedback is conservatively given on mistakes. No cloud, no audio upload.",
+      "tech": ["Python", "Zipformer", "CTC", "FastAPI"],
+      "status": "Prototype",
+      "highlights": ["CPU inference", "Phoneme alignment", "Local, no cloud"],
+      "url": "#",
+      "githubUrl": "https://github.com/"
+    },
+    {
+      "slug": "nederlands-to-graph",
+      "icon": "📊",
+      "kicker": "Education · Python",
+      "title": "Dutch → Graph",
+      "description": "Analyses Dutch sentences and shows them as an interactive graph.",
+      "longDescription": "An educational web app that analyses Dutch text with spaCy and presents the syntactic dependencies as an interactive graph. Backend with FastAPI, frontend with Vite, including tests.",
+      "tech": ["Python", "spaCy", "FastAPI", "Vite"],
+      "status": "Stable",
+      "highlights": ["Syntax analysis", "Interactive graph", "Educational"],
+      "url": "#",
+      "githubUrl": "https://github.com/"
+    }
+  ],
+  "contact": {
+    "intro": "A project, question or collaboration? Send me a message — I usually reply within a day.",
+    "socials": [
+      { "id": "soc-1", "label": "GitHub", "url": "https://github.com/" },
+      { "id": "soc-2", "label": "LinkedIn", "url": "https://www.linkedin.com/" },
+      { "id": "soc-3", "label": "Discord", "url": "#" }
+    ]
+  }
+}

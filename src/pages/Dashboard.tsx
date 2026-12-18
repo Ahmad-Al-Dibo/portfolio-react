@@ -264,7 +264,7 @@ const PROFILE_FIELDS: FieldDef[] = [
 /*  Dashboard                                                          */
 /* ------------------------------------------------------------------ */
 export default function Dashboard() {
-  const { content, hasOverrides, save, reset, exportFile } = useContent();
+  const { content, hasOverrides, save, reset, exportFile, lang, setLang } = useContent();
   const [unlocked, setUnlocked] = useState(
     () => sessionStorage.getItem("portfolio-dash") === "ok",
   );
@@ -334,13 +334,29 @@ export default function Dashboard() {
           <strong>Content-dashboard</strong>
         </div>
         <div className="dash-status">
+          <div className="lang-switch" role="group" aria-label="Taal kiezen">
+            <button
+              className={lang === "nl" ? "active" : ""}
+              onClick={() => setLang("nl")}
+              title="Nederlandse content bewerken"
+            >
+              NL
+            </button>
+            <button
+              className={lang === "en" ? "active" : ""}
+              onClick={() => setLang("en")}
+              title="Edit English content"
+            >
+              EN
+            </button>
+          </div>
           <span className={`pill ${dirty ? "pill-warn" : "pill-ok"}`}>
             {dirty ? "● Niet-gepubliceerde wijzigingen actief" : "● Gelijk aan gepubliceerde site"}
           </span>
         </div>
         <div className="dash-actions">
           <Link to="/" className="btn-mini">🌐 Bekijk site</Link>
-          <button className="btn-mini" onClick={exportFile}>⬇️ Exporteer site.json</button>
+          <button className="btn-mini" onClick={exportFile}>⬇️ Exporteer site.{lang}.json</button>
           <button
             className="btn-mini danger"
             onClick={() => {
@@ -378,8 +394,9 @@ export default function Dashboard() {
 
         <div className="dash-main">
           <p className="dash-help">
-            💾 Wijzigingen worden <strong>automatisch opgeslagen in je browser</strong>.
-            Voor publicatie: <button className="linklike" onClick={exportFile}>exporteer site.json</button>,
+            💾 Wijzigingen worden <strong>automatisch opgeslagen in je browser</strong> —
+            je bewerkt nu de <strong>{lang === "nl" ? "Nederlandse" : "Engelse"}</strong> content.
+            Voor publicatie: <button className="linklike" onClick={exportFile}>exporteer site.{lang}.json</button>,
             vervang het bestand in <code>src/content/</code> en push naar GitHub.
           </p>
 

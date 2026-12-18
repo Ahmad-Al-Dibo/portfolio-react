@@ -40,10 +40,10 @@ function SectionLink({
 
 /**
  * SiteLayout — header + footer voor de publieke site.
- * Bewaart het thema (donker/licht) in localStorage.
+ * Bewaart thema (donker/licht) én taal (nl/en) in localStorage.
  */
 export default function SiteLayout() {
-  const { content, hasOverrides } = useContent();
+  const { content, hasOverrides, lang, setLang, t } = useContent();
   const [theme, setTheme] = useState<"dark" | "light">("light");
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
@@ -81,16 +81,24 @@ export default function SiteLayout() {
           </Link>
 
           <nav className={`main-nav ${menuOpen ? "open" : ""}`} aria-label="Hoofdnavigatie">
-            <NavLink to="/" end>Home</NavLink>
-            <NavLink to="/projecten">Projecten</NavLink>
-            <NavLink to="/blog">Blog</NavLink>
-            <SectionLink id="diensten">Diensten</SectionLink>
-            <SectionLink id="apps">Apps</SectionLink>
-            <SectionLink id="github">GitHub</SectionLink>
-            <SectionLink id="contact" className="nav-cta">Contact →</SectionLink>
+            <NavLink to="/" end>{t.nav.home}</NavLink>
+            <NavLink to="/projecten">{t.nav.projects}</NavLink>
+            <NavLink to="/blog">{t.nav.blog}</NavLink>
+            <SectionLink id="diensten">{t.nav.services}</SectionLink>
+            <SectionLink id="apps">{t.nav.apps}</SectionLink>
+            <SectionLink id="github">{t.nav.github}</SectionLink>
+            <SectionLink id="contact" className="nav-cta">{t.nav.contact}</SectionLink>
           </nav>
 
           <div className="header-actions">
+            <button
+              className="brutal-btn icon-btn lang-btn"
+              onClick={() => setLang(lang === "nl" ? "en" : "nl")}
+              aria-label={lang === "nl" ? "Switch to English" : "Overschakelen naar Nederlands"}
+              title={lang === "nl" ? "English" : "Nederlands"}
+            >
+              {lang === "nl" ? "EN" : "NL"}
+            </button>
             <button
               className="brutal-btn icon-btn"
               onClick={toggleTheme}
@@ -113,8 +121,8 @@ export default function SiteLayout() {
 
       {hasOverrides && (
         <div className="owner-banner">
-          ⚠️ Jouw niet-gepubliceerde wijzigingen zijn actief in deze browser.
-          <Link to="/dashboard">Beheer in dashboard →</Link>
+          ⚠️ {t.ownerBanner}
+          <Link to="/dashboard">{t.ownerBannerLink}</Link>
         </div>
       )}
 
@@ -125,11 +133,11 @@ export default function SiteLayout() {
       <footer className="site-footer">
         <div className="container footer-inner">
           <p>
-            © {new Date().getFullYear()} {content.profile.name} — gebouwd met React + Vite.
+            © {new Date().getFullYear()} {content.profile.name} — {t.footer.built}
           </p>
           <div className="footer-links">
-            <Link to="/dashboard">Dashboard</Link>
-            <a href="#top">↑ Omhoog</a>
+            <Link to="/dashboard">{t.footer.dashboard}</Link>
+            <a href="#top">{t.footer.top}</a>
           </div>
         </div>
       </footer>

@@ -4,12 +4,18 @@ import { useContent } from "../context/ContentContext";
 
 /**
  * Home — de volledige one-page site: hero, stack, diensten, apps,
- * websites, GitHub en contact. Alle inhoud komt uit de ContentContext
- * (site.json + eventuele dashboard-wijzigingen).
+ * websites, blog, GitHub en contact. Alle inhoud komt uit de ContentContext
+ * (site.{taal}.json + eventuele dashboard-wijzigingen).
  */
 export default function Home() {
-  const { content } = useContent();
+  const { content, t } = useContent();
   const { profile, stats, stack, services, apps, websites, github, contact } = content;
+  const fmt = (iso: string) =>
+    new Date(iso + "T00:00:00").toLocaleDateString(t.dateLocale, {
+      day: "numeric",
+      month: "long",
+      year: "numeric",
+    });
 
   return (
     <>
@@ -20,14 +26,14 @@ export default function Home() {
             <Label>{profile.kicker}</Label>
 
             <h1 className="hero-title">
-              Hey, ik ben <Brush>{profile.name.split(" ")[0]}.</Brush>
+              {t.hero.greeting} <Brush>{profile.name.split(" ")[0]}.</Brush>
             </h1>
 
             <p className="hero-sub" dangerouslySetInnerHTML={{ __html: profile.intro }} />
 
             <div className="hero-actions">
-              <a href="#apps" className="btn btn-yellow">📦 Download mijn apps →</a>
-              <a href="#websites" className="btn btn-white">🌐 Bekijk websites</a>
+              <a href="#apps" className="btn btn-yellow">{t.hero.downloadApps}</a>
+              <a href="#websites" className="btn btn-white">{t.hero.viewWebsites}</a>
             </div>
 
             <div className="hero-stats">
@@ -64,11 +70,11 @@ export default function Home() {
       {/* ================= STACK BAND ================= */}
       <section className="band">
         <div className="container">
-          <Label invert>Mijn stack</Label>
-          <h2 className="band-title">Ik bouw met bewezen tools.</h2>
+          <Label invert>{t.stack.label}</Label>
+          <h2 className="band-title">{t.stack.title}</h2>
           <div className="stack-grid">
-            {stack.map((t) => (
-              <span className="stack-chip" key={t}>{t}</span>
+            {stack.map((s) => (
+              <span className="stack-chip" key={s}>{s}</span>
             ))}
           </div>
         </div>
@@ -77,21 +83,21 @@ export default function Home() {
       {/* ================= DIENSTEN ================= */}
       <section className="section" id="diensten">
         <div className="container">
-          <Label>Wat ik bied</Label>
+          <Label>{t.services.label}</Label>
           <h2 className="section-title">
-            Diensten met een <Brush>duidelijk resultaat.</Brush>
+            {t.services.title1} <Brush>{t.services.title2}</Brush>
           </h2>
-          <p className="section-intro">Prijzen in overleg, per project. Altijd met tests en documentatie.</p>
+          <p className="section-intro">{t.services.intro}</p>
 
           <div className="cards-grid">
-            {services.map((s) => (
+            {services.map((s, i) => (
               <article className="card" key={s.id}>
-                <div className="card-num">{String(services.indexOf(s) + 1).padStart(2, "0")}</div>
+                <div className="card-num">{String(i + 1).padStart(2, "0")}</div>
                 <h3>{s.icon} {s.title}</h3>
                 <p>{s.description}</p>
                 <ul className="card-meta">
-                  {s.points.map((p, i) => (
-                    <li key={i}>{p}</li>
+                  {s.points.map((p, j) => (
+                    <li key={j}>{p}</li>
                   ))}
                 </ul>
               </article>
@@ -103,11 +109,11 @@ export default function Home() {
       {/* ================= APPS ================= */}
       <section className="section section-alt" id="apps">
         <div className="container">
-          <Label>Downloads</Label>
+          <Label>{t.apps.label}</Label>
           <h2 className="section-title">
-            Apps die je <Brush>nu kunt downloaden.</Brush>
+            {t.apps.title1} <Brush>{t.apps.title2}</Brush>
           </h2>
-          <p className="section-intro">Eigen gemaakte apps — direct te downloaden, geen winkel nodig.</p>
+          <p className="section-intro">{t.apps.intro}</p>
 
           <div className="cards-grid apps-grid">
             {apps.map((a) => (
@@ -125,11 +131,11 @@ export default function Home() {
                 </div>
                 {a.available && a.downloadUrl ? (
                   <a className="btn btn-yellow btn-block" href={a.downloadUrl} download>
-                    ⬇️ Download
+                    {t.apps.download}
                   </a>
                 ) : (
                   <span className="btn btn-disabled btn-block" aria-disabled="true">
-                    ⏳ Binnenkort beschikbaar
+                    {t.apps.soon}
                   </span>
                 )}
               </article>
@@ -137,9 +143,8 @@ export default function Home() {
           </div>
 
           <p className="download-note">
-            💡 <strong>Tips:</strong> APK installeer je door op Android
-            <em> "Installatie van onbekende bronnen"</em> toe te staan. Exe-installers draaien
-            normaal met een dubbele klik.
+            {t.apps.note} <strong></strong> {t.apps.note1}
+            <em> {t.apps.note2}</em>
           </p>
         </div>
       </section>
@@ -147,11 +152,11 @@ export default function Home() {
       {/* ================= WEBSITES ================= */}
       <section className="section" id="websites">
         <div className="container">
-          <Label>Bekijk mijn werk</Label>
-          <h2 className="section-title">Websites &amp; projecten</h2>
+          <Label>{t.websites.label}</Label>
+          <h2 className="section-title">{t.websites.title}</h2>
           <p className="section-intro">
-            Online te bezoeken — of bekijk{" "}
-            <Link to="/projecten" className="inline-link">alle projecten met details →</Link>
+            {t.websites.intro1}
+            <Link to="/projecten" className="inline-link">{t.websites.intro2}</Link>
           </p>
 
           <div className="rows">
@@ -173,31 +178,25 @@ export default function Home() {
       {/* ================= BLOG ================= */}
       <section className="section section-alt" id="blog">
         <div className="container">
-          <Label>Schrijven</Label>
+          <Label>{t.blogSection.label}</Label>
           <h2 className="section-title">
-            <Brush>Recent geschreven.</Brush>
+            <Brush>{t.blogSection.title}</Brush>
           </h2>
           <p className="section-intro">
-            Notities over wat ik bouw en leer —{" "}
-            <Link to="/blog" className="inline-link">bekijk alle artikelen →</Link>
+            {t.blogSection.intro1}
+            <Link to="/blog" className="inline-link">{t.blogSection.intro2}</Link>
           </p>
 
           <div className="cards-grid">
             {content.blog.slice(0, 3).map((p) => (
               <Link className="card link-card" to={`/blog/${p.slug}`} key={p.slug}>
                 <div className="app-top">
-                  <span className="row-kicker">
-                    {new Date(p.date + "T00:00:00").toLocaleDateString("nl-NL", {
-                      day: "numeric",
-                      month: "long",
-                      year: "numeric",
-                    })}
-                  </span>
+                  <span className="row-kicker">{fmt(p.date)}</span>
                   <span className="tag">{p.tag}</span>
                 </div>
                 <h3>{p.title}</h3>
                 <p>{p.excerpt}</p>
-                <span className="link-arrow">Lees verder →</span>
+                <span className="link-arrow">{t.blogSection.readMore}</span>
               </Link>
             ))}
           </div>
@@ -207,9 +206,9 @@ export default function Home() {
       {/* ================= GITHUB ================= */}
       <section className="band band-github" id="github">
         <div className="container">
-          <Label invert>Open source</Label>
+          <Label invert>{t.github.label}</Label>
           <h2 className="band-title">
-            Bekijk de <Brush>code op GitHub.</Brush>
+            {t.github.title1} <Brush>{t.github.title2}</Brush>
           </h2>
 
           <div className="github-cta">
@@ -226,7 +225,7 @@ export default function Home() {
               </div>
             </div>
             <a className="btn btn-yellow" href={github.profileUrl} target="_blank" rel="noopener noreferrer">
-              🔀 Open GitHub-profiel →
+              {t.github.openProfile}
             </a>
           </div>
 
@@ -252,18 +251,18 @@ export default function Home() {
       {/* ================= CONTACT ================= */}
       <section className="section" id="contact">
         <div className="container contact-wrap">
-          <Label>Contact</Label>
+          <Label>{t.contact.label}</Label>
           <h2 className="section-title">
-            Een idee? <Brush>Laten we praten.</Brush>
+            {t.contact.title1} <Brush>{t.contact.title2}</Brush>
           </h2>
           <p className="section-intro">{contact.intro}</p>
 
           <div className="contact-actions">
             <a className="btn btn-yellow" href={`mailto:${profile.email}`}>
-              ✉️ Stuur een e-mail →
+              {t.contact.mail}
             </a>
             <a className="btn btn-white" href={`mailto:${profile.email}`}>
-              📋 {profile.email}
+              {t.contact.copyMail} {profile.email}
             </a>
           </div>
 
