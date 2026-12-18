@@ -160,17 +160,35 @@ export default function Home() {
           </p>
 
           <div className="rows">
-            {websites.map((w) => (
-              <a className="row-card" key={w.id} href={w.url} target="_blank" rel="noopener noreferrer">
-                <div className="row-tile">{w.icon}</div>
-                <div className="row-body">
-                  <span className="row-kicker">{w.kicker}</span>
-                  <h3>{w.title}</h3>
-                  <p>{w.description}</p>
+            {websites.map((w) => {
+              const hasUrl = Boolean(w.url) && w.url !== "#";
+              const inner = (
+                <>
+                  <div className="row-tile">{w.icon}</div>
+                  <div className="row-body">
+                    <span className="row-kicker">{w.kicker}</span>
+                    <h3>{w.title}</h3>
+                    <p>{w.description}</p>
+                  </div>
+                  <span className="row-arrow">{hasUrl ? "→" : t.websites.soon}</span>
+                </>
+              );
+              return hasUrl ? (
+                <a
+                  className="row-card"
+                  key={w.id}
+                  href={w.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {inner}
+                </a>
+              ) : (
+                <div className="row-card row-card-off" key={w.id}>
+                  {inner}
                 </div>
-                <span className="row-arrow">→</span>
-              </a>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>
@@ -230,20 +248,31 @@ export default function Home() {
           </div>
 
           <div className="repos-grid">
-            {github.repos.map((r) => (
-              <a className="repo-card" key={r.id} href={r.url} target="_blank" rel="noopener noreferrer">
-                <div className="repo-top">
-                  <span>{r.icon} {r.name}</span>
-                  <span className="lang-dot" style={{ "--dot": r.color } as React.CSSProperties} />
+            {github.repos.map((r) => {
+              const inner = (
+                <>
+                  <div className="repo-top">
+                    <span>{r.icon} {r.name}</span>
+                    <span className="lang-dot" style={{ "--dot": r.color } as React.CSSProperties} />
+                  </div>
+                  <p>{r.description}</p>
+                  <div className="repo-meta">
+                    <span>⭐ {r.stars}</span>
+                    <span>🍴 {r.forks}</span>
+                    <span>{r.lang}</span>
+                  </div>
+                </>
+              );
+              return r.url ? (
+                <a className="repo-card" key={r.id} href={r.url} target="_blank" rel="noopener noreferrer">
+                  {inner}
+                </a>
+              ) : (
+                <div className="repo-card repo-card-off" key={r.id}>
+                  {inner}
                 </div>
-                <p>{r.description}</p>
-                <div className="repo-meta">
-                  <span>⭐ {r.stars}</span>
-                  <span>🍴 {r.forks}</span>
-                  <span>{r.lang}</span>
-                </div>
-              </a>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>

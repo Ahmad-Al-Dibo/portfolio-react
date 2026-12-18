@@ -5,9 +5,9 @@
     "title": "Software Developer & AI Builder",
     "intro": "I'm an <strong>app builder</strong>, <strong>web developer</strong> and <strong>AI maker</strong> who builds complete products — from first idea to working release.",
     "location": "Netherlands",
-    "email": "you@example.com",
+    "email": "ahmadaldibo212009@gmail.com",
     "availability": "Available for projects",
-    "githubUsername": "your-username",
+    "githubUsername": "Ahmad-Al-Dibo",
     "linkedinUrl": "https://www.linkedin.com/"
   },
   "stats": [
@@ -101,22 +101,22 @@
     }
   ],
   "websites": [
-    { "id": "web-1", "icon": "💼", "kicker": "Project 01 · Web app", "title": "Portfolio Platform", "description": "Full portfolio platform with its own dashboard and CMS (React + Supabase).", "url": "#" },
-    { "id": "web-2", "icon": "📊", "kicker": "Project 02 · Education", "title": "Dutch → Graph", "description": "Educational tool that analyses Dutch sentences and shows them as an interactive graph.", "url": "#" },
-    { "id": "web-3", "icon": "🛡️", "kicker": "Project 03 · Tool", "title": "LexiRules", "description": "Multilingual moderation policy engine — create, test and export rules.", "url": "#" },
-    { "id": "web-4", "icon": "🧭", "kicker": "Project 04 · Platform", "title": "GPS Fleet Management", "description": "Manage vehicles and trackers with live GPS tracking (Next.js + Prisma).", "url": "#" },
-    { "id": "web-5", "icon": "🎓", "kicker": "Project 05 · Learning", "title": "NEXUS Learning Platform", "description": "Learning platform with roadmaps, progress tracking and detailed feature documentation.", "url": "#" },
-    { "id": "web-6", "icon": "📖", "kicker": "Project 06 · AI", "title": "Quran Tartil Helper", "description": "Offline recitation check with phoneme alignment — fully local.", "url": "#" }
+    { "id": "web-1", "icon": "💼", "kicker": "Project 01 · Web app", "title": "Portfolio Platform", "description": "Full portfolio platform with its own dashboard and CMS (React + Supabase).", "url": "https://ahmad-al-dibo.github.io/portfolio-react/" },
+    { "id": "web-2", "icon": "📊", "kicker": "Project 02 · Education", "title": "Dutch → Graph", "description": "Educational tool that analyses Dutch sentences and shows them as an interactive graph.", "url": "" },
+    { "id": "web-3", "icon": "🛡️", "kicker": "Project 03 · Tool", "title": "LexiRules", "description": "Multilingual moderation policy engine — create, test and export rules.", "url": "" },
+    { "id": "web-4", "icon": "🧭", "kicker": "Project 04 · Platform", "title": "GPS Fleet Management", "description": "Manage vehicles and trackers with live GPS tracking (Next.js + Prisma).", "url": "https://github.com/Ahmad-Al-Dibo/GPS-tracker-systeem" },
+    { "id": "web-5", "icon": "🎓", "kicker": "Project 05 · Learning", "title": "NEXUS Learning Platform", "description": "Learning platform with roadmaps, progress tracking and detailed feature documentation.", "url": "" },
+    { "id": "web-6", "icon": "📖", "kicker": "Project 06 · AI", "title": "Quran Tartil Helper", "description": "Offline recitation check with phoneme alignment — fully local.", "url": "" }
   ],
   "github": {
-    "profileUrl": "https://github.com/",
+    "profileUrl": "https://github.com/Ahmad-Al-Dibo",
     "repos": [
-      { "id": "repo-1", "icon": "📱", "name": "AdamPrism", "description": "Offline-first Android assistant with local LLMs.", "stars": 0, "forks": 0, "lang": "Kotlin", "color": "#7F52FF", "url": "https://github.com/" },
-      { "id": "repo-2", "icon": "📝", "name": "MdLantern", "description": "Lightweight local Markdown explorer and editor.", "stars": 0, "forks": 0, "lang": "TypeScript", "color": "#3178C6", "url": "https://github.com/" },
-      { "id": "repo-3", "icon": "🔌", "name": "Phone Controller", "description": "ADB Android Developer Toolkit for Windows.", "stars": 0, "forks": 0, "lang": "Rust", "color": "#FFA500", "url": "https://github.com/" },
-      { "id": "repo-4", "icon": "🌐", "name": "Portfolio Platform", "description": "This portfolio platform with dashboard and CMS.", "stars": 0, "forks": 0, "lang": "React", "color": "#61DAFB", "url": "https://github.com/" },
-      { "id": "repo-5", "icon": "📊", "name": "Nederlands-TO-Graph", "description": "Dutch syntax analyser using spaCy.", "stars": 0, "forks": 0, "lang": "Python", "color": "#3776AB", "url": "https://github.com/" },
-      { "id": "repo-6", "icon": "🤖", "name": "Storys Generator", "description": "Islamic comic studio — from story to pages.", "stars": 0, "forks": 0, "lang": "Python", "color": "#3776AB", "url": "https://github.com/" }
+      { "id": "repo-1", "icon": "📱", "name": "AdamPrism", "description": "Offline-first Android assistant with local LLMs.", "stars": 0, "forks": 0, "lang": "Kotlin", "color": "#7F52FF", "url": "https://github.com/Ahmad-Al-Dibo/adamprism-android" },
+      { "id": "repo-2", "icon": "📝", "name": "MdLantern", "description": "Lightweight local Markdown explorer and editor.", "stars": 0, "forks": 0, "lang": "TypeScript", "color": "#3178C6", "url": "https://github.com/Ahmad-Al-Dibo/MdLantern" },
+      { "id": "repo-3", "icon": "🔌", "name": "Phone Controller", "description": "ADB Android Developer Toolkit for Windows.", "stars": 0, "forks": 0, "lang": "Rust", "color": "#FFA500", "url": "" },
+      { "id": "repo-4", "icon": "🌐", "name": "Portfolio Platform", "description": "This portfolio platform with dashboard and CMS.", "stars": 0, "forks": 0, "lang": "React", "color": "#61DAFB", "url": "https://github.com/Ahmad-Al-Dibo/portfolio-react" },
+      { "id": "repo-5", "icon": "📊", "name": "Nederlands-TO-Graph", "description": "Dutch syntax analyser using spaCy.", "stars": 0, "forks": 0, "lang": "Python", "color": "#3776AB", "url": "" },
+      { "id": "repo-6", "icon": "🤖", "name": "Storys Generator", "description": "Islamic comic studio — from story to pages.", "stars": 0, "forks": 0, "lang": "Python", "color": "#3776AB", "url": "" }
     ]
   },
   "blog": [

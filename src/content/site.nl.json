@@ -5,9 +5,9 @@
     "title": "Software Developer & AI Builder",
     "intro": "Ik ben een <strong>App-builder</strong>, <strong>webdeveloper</strong> en <strong>AI-maker</strong> die complete producten bouwt — van eerste idee tot werkende release.",
     "location": "Nederland",
-    "email": "you@example.com",
+    "email": "ahmadaldibo212009@gmail.com",
     "availability": "Beschikbaar voor opdrachten",
-    "githubUsername": "jouw-gebruikersnaam",
+    "githubUsername": "Ahmad-Al-Dibo",
     "linkedinUrl": "https://www.linkedin.com/"
   },
   "stats": [
@@ -101,22 +101,22 @@
     }
   ],
   "websites": [
-    { "id": "web-1", "icon": "💼", "kicker": "Project 01 · Webapp", "title": "Portfolio Platform", "description": "Volledig portfolio-platform met eigen dashboard en CMS (React + Supabase).", "url": "#" },
-    { "id": "web-2", "icon": "📊", "kicker": "Project 02 · Educatie", "title": "Nederlands → Graph", "description": "Educatieve tool die Nederlandse zinnen analyseert en als interactieve graaf toont.", "url": "#" },
-    { "id": "web-3", "icon": "🛡️", "kicker": "Project 03 · Tool", "title": "LexiRules", "description": "Multilingual moderation policy engine — regels maken, testen en exporteren.", "url": "#" },
-    { "id": "web-4", "icon": "🧭", "kicker": "Project 04 · Platform", "title": "GPS Vlootbeheer", "description": "Voertuigen en trackers beheren met live GPS-tracking (Next.js + Prisma).", "url": "#" },
-    { "id": "web-5", "icon": "🎓", "kicker": "Project 05 · Leren", "title": "NEXUS Learning Platform", "description": "Leerplatform met roadmap, voortgang en uitgebreide functiedocumentatie.", "url": "#" },
-    { "id": "web-6", "icon": "📖", "kicker": "Project 06 · AI", "title": "Quran Tartil Helper", "description": "Offline recitatie-check met foneme-alignering — volledig lokaal.", "url": "#" }
+    { "id": "web-1", "icon": "💼", "kicker": "Project 01 · Webapp", "title": "Portfolio Platform", "description": "Volledig portfolio-platform met eigen dashboard en CMS (React + Supabase).", "url": "https://ahmad-al-dibo.github.io/portfolio-react/" },
+    { "id": "web-2", "icon": "📊", "kicker": "Project 02 · Educatie", "title": "Nederlands → Graph", "description": "Educatieve tool die Nederlandse zinnen analyseert en als interactieve graaf toont.", "url": "" },
+    { "id": "web-3", "icon": "🛡️", "kicker": "Project 03 · Tool", "title": "LexiRules", "description": "Multilingual moderation policy engine — regels maken, testen en exporteren.", "url": "" },
+    { "id": "web-4", "icon": "🧭", "kicker": "Project 04 · Platform", "title": "GPS Vlootbeheer", "description": "Voertuigen en trackers beheren met live GPS-tracking (Next.js + Prisma).", "url": "https://github.com/Ahmad-Al-Dibo/GPS-tracker-systeem" },
+    { "id": "web-5", "icon": "🎓", "kicker": "Project 05 · Leren", "title": "NEXUS Learning Platform", "description": "Leerplatform met roadmap, voortgang en uitgebreide functiedocumentatie.", "url": "" },
+    { "id": "web-6", "icon": "📖", "kicker": "Project 06 · AI", "title": "Quran Tartil Helper", "description": "Offline recitatie-check met foneme-alignering — volledig lokaal.", "url": "" }
   ],
   "github": {
-    "profileUrl": "https://github.com/",
+    "profileUrl": "https://github.com/Ahmad-Al-Dibo",
     "repos": [
-      { "id": "repo-1", "icon": "📱", "name": "AdamPrism", "description": "Offline-first Android-assistent met lokale LLM's.", "stars": 0, "forks": 0, "lang": "Kotlin", "color": "#7F52FF", "url": "https://github.com/" },
-      { "id": "repo-2", "icon": "📝", "name": "MdLantern", "description": "Lichte lokale Markdown-verkenner en editor.", "stars": 0, "forks": 0, "lang": "TypeScript", "color": "#3178C6", "url": "https://github.com/" },
-      { "id": "repo-3", "icon": "🔌", "name": "Phone Controller", "description": "ADB Android Developer Toolkit voor Windows.", "stars": 0, "forks": 0, "lang": "Rust", "color": "#FFA500", "url": "https://github.com/" },
-      { "id": "repo-4", "icon": "🌐", "name": "Portfolio Platform", "description": "Dit portfolio-platform met dashboard en CMS.", "stars": 0, "forks": 0, "lang": "React", "color": "#61DAFB", "url": "https://github.com/" },
-      { "id": "repo-5", "icon": "📊", "name": "Nederlands-TO-Graph", "description": "Nederlandse syntaxis-analyzer met spaCy.", "stars": 0, "forks": 0, "lang": "Python", "color": "#3776AB", "url": "https://github.com/" },
-      { "id": "repo-6", "icon": "🤖", "name": "Storys Generator", "description": "Islamic comic studio — van verhaal tot strip.", "stars": 0, "forks": 0, "lang": "Python", "color": "#3776AB", "url": "https://github.com/" }
+      { "id": "repo-1", "icon": "📱", "name": "AdamPrism", "description": "Offline-first Android-assistent met lokale LLM's.", "stars": 0, "forks": 0, "lang": "Kotlin", "color": "#7F52FF", "url": "https://github.com/Ahmad-Al-Dibo/adamprism-android" },
+      { "id": "repo-2", "icon": "📝", "name": "MdLantern", "description": "Lichte lokale Markdown-verkenner en editor.", "stars": 0, "forks": 0, "lang": "TypeScript", "color": "#3178C6", "url": "https://github.com/Ahmad-Al-Dibo/MdLantern" },
+      { "id": "repo-3", "icon": "🔌", "name": "Phone Controller", "description": "ADB Android Developer Toolkit voor Windows.", "stars": 0, "forks": 0, "lang": "Rust", "color": "#FFA500", "url": "" },
+      { "id": "repo-4", "icon": "🌐", "name": "Portfolio Platform", "description": "Dit portfolio-platform met dashboard en CMS.", "stars": 0, "forks": 0, "lang": "React", "color": "#61DAFB", "url": "https://github.com/Ahmad-Al-Dibo/portfolio-react" },
+      { "id": "repo-5", "icon": "📊", "name": "Nederlands-TO-Graph", "description": "Nederlandse syntaxis-analyzer met spaCy.", "stars": 0, "forks": 0, "lang": "Python", "color": "#3776AB", "url": "" },
+      { "id": "repo-6", "icon": "🤖", "name": "Storys Generator", "description": "Islamic comic studio — van verhaal tot strip.", "stars": 0, "forks": 0, "lang": "Python", "color": "#3776AB", "url": "" }
     ]
   },
   "blog": [

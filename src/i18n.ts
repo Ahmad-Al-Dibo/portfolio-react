@@ -54,6 +54,7 @@ export const ui = {
       title: "Websites & projecten",
       intro1: "Online te bezoeken — of bekijk ",
       intro2: "alle projecten met details →",
+      soon: "⏳ Binnenkort online",
     },
     blogSection: {
       label: "Schrijven",
@@ -151,6 +152,7 @@ export const ui = {
       title: "Websites & projects",
       intro1: "Visit online — or browse ",
       intro2: "all projects with details →",
+      soon: "⏳ Online soon",
     },
     blogSection: {
       label: "Writing",

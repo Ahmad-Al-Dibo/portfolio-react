@@ -574,6 +574,22 @@ button { font-family: var(--font); }
 .row-arrow { font-size: 1.8rem; font-weight: 700; transition: transform 0.15s ease; }
 .row-card:hover .row-arrow { transform: translateX(6px); }
 
+/* Niet-klikbare variant (nog geen URL) */
+.row-card-off { cursor: default; opacity: 0.75; }
+.row-card-off:hover { transform: none; box-shadow: var(--shadow); }
+.row-card-off .row-arrow {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  border: 2px dashed var(--muted);
+  padding: 5px 10px;
+  white-space: nowrap;
+}
+.repo-card-off { opacity: 0.7; cursor: default; }
+.repo-card-off:hover { transform: none; box-shadow: 5px 5px 0 var(--accent); }
+
 /* ---------------- GitHub ---------------- */
 .github-cta {
   display: flex;
